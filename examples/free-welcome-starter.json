@@ -1,0 +1,33 @@
+{
+  "projectName": "Free Welcome Starter (2 Standard Clips)",
+  "budgetCredits": 100,
+  "requireWatermarkFree": false,
+  "shots": [
+    {
+      "id": "intro-t2v",
+      "title": "Coffee Pour Opening Shot",
+      "model": "minimax-h3-standard",
+      "scene": "text-to-video",
+      "duration": 5,
+      "resolution": "native",
+      "aspectRatio": "16:9",
+      "prompt": "Warm morning sunlight through a cafe window as dark espresso pours slowly into a ceramic cup, gentle steam rising, slow 5-second dolly-in with natural pouring audio."
+    },
+    {
+      "id": "product-i2v",
+      "title": "Packaging Hero Slow Orbit",
+      "model": "minimax-h3-standard",
+      "scene": "image-to-video",
+      "duration": 5,
+      "resolution": "native",
+      "aspectRatio": "16:9",
+      "prompt": "Slow clockwise camera orbit around the matte coffee bag on a walnut table, soft rim light shimmer across the label, keep logo geometry steady.",
+      "startFrame": {
+        "width": 1280,
+        "height": 720,
+        "format": "png",
+        "sizeMb": 1.8
+      }
+    }
+  ]
+}

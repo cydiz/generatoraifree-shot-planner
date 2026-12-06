@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "AI Video Shot & Credit Planner",
+  "version": "1.0.0",
+  "description": "Offline AI video shot-list validator, reference-frame preflight checker, and multi-model credit calculator for Generator AI Free.",
+  "permissions": [],
+  "host_permissions": [],
+  "action": {
+    "default_title": "AI Video Shot & Credit Planner",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon-16.png",
+      "48": "icon-48.png",
+      "128": "icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
+}

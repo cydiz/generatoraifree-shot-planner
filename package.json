@@ -1,0 +1,54 @@
+{
+  "name": "generatoraifree-shot-planner",
+  "version": "1.0.0",
+  "description": "Offline AI video shot-list validator, reference-frame preflight checker, and multi-model credit budget planner for Generator AI Free workflows.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "bin": {
+    "gaf-shot-planner": "./bin/shot-planner.js",
+    "ai-video-shot-planner": "./bin/shot-planner.js"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "index.js",
+    "index.d.ts",
+    "src/core.js",
+    "bin/shot-planner.js",
+    "examples/",
+    "guides/"
+  ],
+  "scripts": {
+    "test": "node --test test/shot-planner.test.mjs"
+  },
+  "keywords": [
+    "ai-video",
+    "video-generation",
+    "image-to-video",
+    "text-to-video",
+    "prompt-validator",
+    "credit-calculator",
+    "shot-list",
+    "offline-tool"
+  ],
+  "author": "Generator AI Free (hello@generatoraifree.com)",
+  "license": "MIT",
+  "homepage": "https://generatoraifree.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cydiz/generatoraifree-shot-planner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cydiz/generatoraifree-shot-planner/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

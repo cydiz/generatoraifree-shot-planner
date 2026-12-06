@@ -1,0 +1,55 @@
+{
+  "projectName": "Cloud Product Launch Reel (Plan A)",
+  "budgetCredits": 320,
+  "requireWatermarkFree": true,
+  "shots": [
+    {
+      "id": "hero-veo",
+      "title": "Studio Product Reveal (Veo 3.1)",
+      "model": "veo3.1-fast",
+      "scene": "text-to-video",
+      "duration": 8,
+      "resolution": "1080p",
+      "aspectRatio": "16:9",
+      "prompt": "Sleek matte-black wireless headphones resting on brushed slate, soft key light sweeping left to right, shallow depth of field, subtle studio room tone."
+    },
+    {
+      "id": "transition-magi2",
+      "title": "Desk to Street Transition (MAGI-2 FLF)",
+      "model": "magi-2",
+      "scene": "first-last-frame",
+      "duration": 5,
+      "resolution": "1080p",
+      "aspectRatio": "16:9",
+      "prompt": "Smooth continuous camera push from the headphones on an oak desk seamlessly morphing into a twilight city crosswalk as ambient street audio swells cleanly.",
+      "startFrame": {
+        "width": 1920,
+        "height": 1080,
+        "format": "jpg",
+        "sizeMb": 2.4
+      },
+      "endFrame": {
+        "width": 1920,
+        "height": 1080,
+        "format": "jpg",
+        "sizeMb": 2.1
+      }
+    },
+    {
+      "id": "broll-muse",
+      "title": "Quick Texture Cutaway (Muse)",
+      "model": "muse-video-ext",
+      "scene": "image-to-video",
+      "duration": 5,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "prompt": "Gentle macro pan across acoustic mesh fabric with subtle dust motes catching warm rim light.",
+      "startFrame": {
+        "width": 640,
+        "height": 320,
+        "format": "webp",
+        "sizeMb": 0.6
+      }
+    }
+  ]
+}

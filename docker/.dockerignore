@@ -1,0 +1,8 @@
+node_modules
+.git
+web
+chrome-extension
+guides
+test
+*.tgz
+*.zip

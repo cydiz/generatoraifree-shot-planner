@@ -1,0 +1,33 @@
+{
+  "projectName": "Cloud Product Launch Reel (Plan B — Kling 4.0 Upgrade)",
+  "budgetCredits": 320,
+  "requireWatermarkFree": true,
+  "shots": [
+    {
+      "id": "hero-kling",
+      "title": "Studio Product Reveal (Kling 4.0 720p)",
+      "model": "kling-v4",
+      "scene": "text-to-video",
+      "duration": 5,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "prompt": "Sleek matte-black wireless headphones resting on brushed slate, soft key light sweeping left to right, shallow depth of field, subtle studio room tone."
+    },
+    {
+      "id": "broll-wan",
+      "title": "Ambient Cutaway (Wan 3.0 1080p)",
+      "model": "wan3.0-video",
+      "scene": "image-to-video",
+      "duration": 5,
+      "resolution": "1080p",
+      "aspectRatio": "16:9",
+      "prompt": "Gentle macro pan across acoustic mesh fabric with subtle dust motes catching warm rim light.",
+      "startFrame": {
+        "width": 1280,
+        "height": 720,
+        "format": "png",
+        "sizeMb": 1.2
+      }
+    }
+  ]
+}

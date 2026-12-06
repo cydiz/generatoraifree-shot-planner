@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Video Shot &amp; Credit Planner — Offline Tool for Generator AI Free</title>
+  <meta name="description" content="Free offline AI video shot-list validator, reference-frame preflight checker, and multi-model credit budget calculator for Generator AI Free workflows." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="pill">Offline Tool · v1.0.0 · MIT</span>
+        <nav class="links" aria-label="External links">
+          <a href="https://generatoraifree.com/" target="_blank" rel="noopener noreferrer">Generator AI Free</a>
+          <a href="https://generatoraifree.com/pricing" target="_blank" rel="noopener noreferrer">Pricing</a>
+          <a href="https://github.com/cydiz/generatoraifree-shot-planner" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+      <h1>AI Video Shot &amp; Credit Planner</h1>
+      <p class="subtitle">
+        Validate Text-to-Video, Image-to-Video, and First &amp; Last Frame shot lists, inspect local reference photo dimensions (&ge; 320 px short edge, &le; 10 MB), compare Plan A minus Plan B credit totals, and export CSV, JSON, or Markdown briefs completely offline.
+      </p>
+      <p class="disclaimer">
+        <strong>Offline preflight only:</strong> Runs 100% locally in your browser with zero uploads, zero API calls, and zero model weights. Passing metadata validation does not guarantee rendered visual quality, identity consistency, or live account balances.
+      </p>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Planner views">
+      <button type="button" role="tab" id="tab-plan" aria-selected="true" class="tab active">Shot Plan &amp; Preflight</button>
+      <button type="button" role="tab" id="tab-compare" aria-selected="false" class="tab">Compare Plan A &minus; Plan B</button>
+    </div>
+
+    <section id="panel-plan" class="panel">
+      <div class="toolbar">
+        <span class="toolbar-label">Presets:</span>
+        <button type="button" id="preset-free" class="btn-secondary">Free 100-Cr Starter (90 cr)</button>
+        <button type="button" id="preset-cloud" class="btn-secondary">Cloud Product Reel (160 cr)</button>
+        <button type="button" id="preset-over" class="btn-secondary">Over-Budget Deficit (&minus;65 cr)</button>
+        <button type="button" id="preset-bad" class="btn-secondary">Invalid 319px Sample</button>
+        <button type="button" id="btn-clear" class="btn-ghost">Clear</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>1. Shot Plan JSON</h2>
+          <label class="field-label" for="plan-json">Edit or paste a shot plan JSON</label>
+          <textarea id="plan-json" rows="16" spellcheck="false"></textarea>
+
+          <div class="photo-check">
+            <h3>Local Reference Image Preflight (No Upload)</h3>
+            <p class="hint">Select a local PNG, JPG/JPEG, or WebP file to read actual pixel dimensions &amp; size in-browser (&ge; 320 px short edge, &le; 10 MB).</p>
+            <input type="file" id="image-file" accept="image/png,image/jpeg,image/webp" />
+            <div id="image-result" class="image-result" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>2. Validation &amp; Credit Summary</h2>
+          <div id="plan-status" class="status-box" aria-live="polite"></div>
+          <div id="plan-metrics" class="metrics-grid"></div>
+          <div id="plan-warnings" class="warnings-box"></div>
+          <div class="table-wrap">
+            <table id="plan-table" class="data-table">
+              <thead>
+                <tr>
+                  <th>Shot</th>
+                  <th>Model</th>
+                  <th>Mode</th>
+                  <th>Dur</th>
+                  <th>Credits</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="actions">
+            <button type="button" id="dl-csv" class="btn-primary">Download CSV</button>
+            <button type="button" id="dl-json" class="btn-secondary">Download JSON</button>
+            <button type="button" id="dl-md" class="btn-secondary">Download Markdown</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-compare" class="panel hidden">
+      <div class="toolbar">
+        <span class="toolbar-label">Comparison Presets:</span>
+        <button type="button" id="cmp-preset-neg" class="btn-secondary">Plan A Cheaper (&minus;228 cr)</button>
+        <button type="button" id="cmp-preset-tie" class="btn-secondary">Exact Tie (0 cr)</button>
+        <button type="button" id="cmp-preset-invalid" class="btn-secondary">Invalid Plan B</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Plan A JSON</h2>
+          <textarea id="cmp-a" rows="12" spellcheck="false"></textarea>
+        </div>
+        <div class="card">
+          <h2>Plan B JSON</h2>
+          <textarea id="cmp-b" rows="12" spellcheck="false"></textarea>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Comparison Result (Signed Delta = Plan A &minus; Plan B)</h2>
+        <div id="cmp-status" class="status-box" aria-live="polite"></div>
+        <div id="cmp-metrics" class="metrics-grid"></div>
+        <div class="actions">
+          <button type="button" id="dl-cmp-csv" class="btn-primary">Download Comparison CSV</button>
+          <button type="button" id="dl-cmp-json" class="btn-secondary">Download Comparison JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Built as an independent MIT offline planning utility for <a href="https://generatoraifree.com/" target="_blank" rel="noopener noreferrer">Generator AI Free</a> (100 welcome credits for eligible new accounts on MiniMax H3 Standard; Paid Cloud models require purchased credits starting at US$3.99 Trial Pack). Support: <a href="mailto:hello@generatoraifree.com">hello@generatoraifree.com</a>.
+      </p>
+    </footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
