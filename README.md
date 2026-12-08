@@ -14,7 +14,7 @@ An **offline, zero-dependency** shot-list validator, reference-frame preflight c
   - Text to Video: `40 / 80 / 120` credits for `5s / 10s / 15s`
   - Image to Video & First-and-Last-Frame: `50 / 100 / 150` credits for `5s / 10s / 15s`
 - **36 Paid Cloud video models (purchased credits only):** Native MAGI-2 (4–30s 1080p audio), Veo 3.1 (8s), Kling 4.0, Seedance 2.5, Wan 3.0, and Muse Video (from 3 credits/clip).
-- **Watermarks & Cloud Storage:** Unpaid free Standard exports carry a centered `generatoraifree.com` watermark; any paid order (starting at the US$3.99 Trial Pack / 320 permanent credits) retroactively removes watermarks on past and new clips. Private cloud storage retention scales by tier: Free **7 days**, Credit Packs & Lite **30 days**, Plus **90 days**, Pro **180 days**, Max **365 days**.
+- **Watermarks & Cloud Storage:** Unpaid free Standard exports carry a centered `generatoraifree.com` watermark; any paid order (starting at **US$10 / 1,000 permanent credits** via Waffo Pancake & PayPal) retroactively removes watermarks on past and new clips. Private cloud storage retention scales by tier: Free **7 days**, Credit Packs & Lite **30 days**, Plus **90 days**, Pro **180 days**, Max **365 days**.
 - **Limitations:** Direct video `edit`/`extend` is not exposed by current upstream cloud APIs, and AI Image Studio is currently in preview on production.
 
 ## Start With the Creator Tutorials
@@ -23,6 +23,7 @@ An **offline, zero-dependency** shot-list validator, reference-frame preflight c
 2. [Image-to-Video Reference Photo Preparation & Motion Prompting](./guides/02-image-to-video-photo-prep.md)
 3. [Text-to-Video Single-Shot Prompting & Multi-Model Selection](./guides/03-text-to-video-single-shot-prompts.md)
 4. [First & Last Frame Transitions & Offline Preflight Troubleshooting](./guides/04-first-last-frame-and-troubleshooting.md)
+5. [HappyWan (Wan 4.0) Preview Specs, JSON Payload Validation & 3-Shot Product Playbook](./guides/05-happywan-wan4-preview-and-payload-guide.md) (also live with a free browser JSON draft editor & 20 FAQs at [generatoraifree.com/happywan-preview](https://generatoraifree.com/happywan-preview))
 
 ## What This Offline Tool Does
 
