@@ -25,6 +25,7 @@ An **offline, zero-dependency** shot-list validator, reference-frame preflight c
 4. [First & Last Frame Transitions & Offline Preflight Troubleshooting](./guides/04-first-last-frame-and-troubleshooting.md)
 5. [HappyWan (Wan 4.0) Preview Specs, JSON Payload Validation & 3-Shot Product Playbook](./guides/05-happywan-wan4-preview-and-payload-guide.md) (also live with a free browser JSON draft editor & 20 FAQs at [generatoraifree.com/happywan-preview](https://generatoraifree.com/happywan-preview))
 6. [MiniMax H3 Cloud 2K First & Last Frame: Building a 9s 9:16 One-Take Studio Portrait](./guides/06-minimax-h3-2k-first-last-frame-one-take.md) (watch the verified 2K 9:16 showcase & keyframes at [generatoraifree.com/minimax-h3-video-generator#h3-real-case](https://generatoraifree.com/minimax-h3-video-generator#h3-real-case))
+7. [Nano Banana 3 (`gemini-nano-banana-3`): 1K–8K Specs, 3–6 PNG Layers, Editable SVGs & Prompt Builder Guide](./guides/07-nano-banana-3-layers-svg-8k-guide.md) (free prompt & API draft builder + 20 FAQs at [generatoraifree.com/nano-banana-3](https://generatoraifree.com/nano-banana-3))
 
 ## What This Offline Tool Does
 
