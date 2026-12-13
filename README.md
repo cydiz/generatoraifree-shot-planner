@@ -26,6 +26,9 @@ An **offline, zero-dependency** shot-list validator, reference-frame preflight c
 5. [HappyWan (Wan 4.0) Preview Specs, JSON Payload Validation & 3-Shot Product Playbook](./guides/05-happywan-wan4-preview-and-payload-guide.md) (also live with a free browser JSON draft editor & 20 FAQs at [generatoraifree.com/happywan-preview](https://generatoraifree.com/happywan-preview))
 6. [MiniMax H3 Cloud 2K First & Last Frame: Building a 9s 9:16 One-Take Studio Portrait](./guides/06-minimax-h3-2k-first-last-frame-one-take.md) (watch the verified 2K 9:16 showcase & keyframes at [generatoraifree.com/minimax-h3-video-generator#h3-real-case](https://generatoraifree.com/minimax-h3-video-generator#h3-real-case))
 7. [Nano Banana 3 (`gemini-nano-banana-3`): 1K–8K Specs, 3–6 PNG Layers, Editable SVGs & Prompt Builder Guide](./guides/07-nano-banana-3-layers-svg-8k-guide.md) (free prompt & API draft builder + 20 FAQs at [generatoraifree.com/nano-banana-3](https://generatoraifree.com/nano-banana-3))
+8. [2026 Per-Clip AI Video Cost Benchmark: Veo 3.1 vs Kling 4.0 vs Seedance 2.5 vs Wan 3.0 vs MAGI-2 (720p & 1080p)](./guides/08-2026-per-clip-ai-video-cost-benchmark.md) (live interactive calculator & quote table at [generatoraifree.com/pricing#per-clip-cost-benchmark](https://generatoraifree.com/pricing#per-clip-cost-benchmark))
+9. [Same-Photo AI Image-to-Video Test (2026): Unedited 5s MP4s, Label Preservation & Watermark Placement Proof](./guides/09-same-photo-image-to-video-unedited-benchmark.md) (unedited raw MP4 downloads, contact strips & watermark proof at [generatoraifree.com/ai-video-benchmarks](https://generatoraifree.com/ai-video-benchmarks))
+
 
 ## What This Offline Tool Does
 
