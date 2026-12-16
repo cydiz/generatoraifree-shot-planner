@@ -7,14 +7,15 @@ An **offline, zero-dependency** shot-list validator, reference-frame preflight c
 
 ## What Is Generator AI Free?
 
-[Generator AI Free](https://generatoraifree.com/) is a browser-based AI video creation platform offering:
+[Generator AI Free](https://generatoraifree.com/) is a browser-based AI video creation platform offering **39 live video models** (**MiniMax H3 Standard** + **38 Paid Cloud models**):
 
+- **No-Login 5s Photo-to-Video Trial (live):** Try 1 free watermarked MiniMax H3 Standard 5s MP4 without signing up or entering a card at [generatoraifree.com/image-to-video](https://generatoraifree.com/image-to-video) (1 trial per browser every 30 days; 24-hour download window; guest clips stay browser-only).
 - **Free starter tier (no credit card required):** Eligible new accounts receive **100 welcome credits** (valid 30 days — enough for two 5-second MiniMax H3 Standard videos) plus **+5 daily check-in credits** (7-day rolling validity).
 - **MiniMax H3 Standard (free-credit eligible, 24 fps MP4 with native audio):**
   - Text to Video: `40 / 80 / 120` credits for `5s / 10s / 15s`
   - Image to Video & First-and-Last-Frame: `50 / 100 / 150` credits for `5s / 10s / 15s`
-- **36 Paid Cloud video models (purchased credits only):** Native MAGI-2 (4–30s 1080p audio), Veo 3.1 (8s), Kling 4.0, Seedance 2.5, Wan 3.0, and Muse Video (from 3 credits/clip).
-- **Watermarks & Cloud Storage:** Unpaid free Standard exports carry a centered `generatoraifree.com` watermark; any paid order (starting at **US$10 / 1,000 permanent credits** via Waffo Pancake & PayPal) retroactively removes watermarks on past and new clips. Private cloud storage retention scales by tier: Free **7 days**, Credit Packs & Lite **30 days**, Plus **90 days**, Pro **180 days**, Max **365 days**.
+- **38 Paid Cloud video models (39 live models total, purchased credits only):** [HappyWan 2–45s](https://generatoraifree.com/happywan), Native MAGI-2 (4–30s 1080p audio), Veo 3.1 (8s), Kling 4.0, Seedance 2.5, Wan 3.0, and Muse Video (from 3 credits/clip) — see [Compare 39 Models](https://generatoraifree.com/compare-ai-video-models).
+- **Watermarks & Cloud Storage:** Unpaid guest and free Standard exports carry a centered `generatoraifree.com` watermark; completing any paid order (starting at **US$10 / 1,000 permanent credits** via Waffo Pancake & PayPal) unlocks clean downloads for eligible account clips still accessible within retention. Private cloud storage retention scales by tier: Free **7 days**, Credit Packs & Lite **30 days**, Plus **90 days**, Pro **180 days**, Max **365 days**.
 - **Limitations:** Direct video `edit`/`extend` is not exposed by current upstream cloud APIs, and AI Image Studio is currently in preview on production.
 
 ## Start With the Creator Tutorials
@@ -28,7 +29,7 @@ An **offline, zero-dependency** shot-list validator, reference-frame preflight c
 7. [Nano Banana 3 (`gemini-nano-banana-3`): 1K–8K Specs, 3–6 PNG Layers, Editable SVGs & Prompt Builder Guide](./guides/07-nano-banana-3-layers-svg-8k-guide.md) (free prompt & API draft builder + 20 FAQs at [generatoraifree.com/nano-banana-3](https://generatoraifree.com/nano-banana-3))
 8. [2026 Per-Clip AI Video Cost Benchmark: Veo 3.1 vs Kling 4.0 vs Seedance 2.5 vs Wan 3.0 vs MAGI-2 (720p & 1080p)](./guides/08-2026-per-clip-ai-video-cost-benchmark.md) (live interactive calculator & quote table at [generatoraifree.com/pricing#per-clip-cost-benchmark](https://generatoraifree.com/pricing#per-clip-cost-benchmark))
 9. [Same-Photo AI Image-to-Video Test (2026): Unedited 5s MP4s, Label Preservation & Watermark Placement Proof](./guides/09-same-photo-image-to-video-unedited-benchmark.md) (unedited raw MP4 downloads, contact strips & watermark proof at [generatoraifree.com/ai-video-benchmarks](https://generatoraifree.com/ai-video-benchmarks))
-
+10. [Free AI Image-to-Video Without Login (2026): Live 5s MP4 Trial, Watermark Rules & 39-Model Studio](./guides/10-no-login-5s-image-to-video-and-39-model-guide.md) (try the live no-login 5s trial at [generatoraifree.com/image-to-video](https://generatoraifree.com/image-to-video) + [HappyWan 2–45s](https://generatoraifree.com/happywan))
 
 ## What This Offline Tool Does
 
